@@ -9,3 +9,5 @@ real-world patent data from the USPTO PatentsView dataset.
 - **Scale:** 9.4M patents, 4.3M inventors, 516K companies
 
 ## 🗂️ Project Structure
+
+GitHub Repo: https://github.com/Jovan48/patent-pipeline.git
