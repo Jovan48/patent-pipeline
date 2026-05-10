@@ -11,3 +11,4 @@ real-world patent data from the USPTO PatentsView dataset.
 ## 🗂️ Project Structure
 
 GitHub Repo: https://github.com/Jovan48/patent-pipeline.git
+App Dashboard : http://localhost:8501/
